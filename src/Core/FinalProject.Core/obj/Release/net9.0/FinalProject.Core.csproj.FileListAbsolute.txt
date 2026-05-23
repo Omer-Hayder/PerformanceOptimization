@@ -1,0 +1,11 @@
+D:\Projects\Final Project\src\Core\FinalProject.Core\bin\Release\net9.0\FinalProject.Core.deps.json
+D:\Projects\Final Project\src\Core\FinalProject.Core\bin\Release\net9.0\FinalProject.Core.dll
+D:\Projects\Final Project\src\Core\FinalProject.Core\bin\Release\net9.0\FinalProject.Core.pdb
+D:\Projects\Final Project\src\Core\FinalProject.Core\obj\Release\net9.0\FinalProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Final Project\src\Core\FinalProject.Core\obj\Release\net9.0\FinalProject.Core.AssemblyInfoInputs.cache
+D:\Projects\Final Project\src\Core\FinalProject.Core\obj\Release\net9.0\FinalProject.Core.AssemblyInfo.cs
+D:\Projects\Final Project\src\Core\FinalProject.Core\obj\Release\net9.0\FinalProject.Core.csproj.CoreCompileInputs.cache
+D:\Projects\Final Project\src\Core\FinalProject.Core\obj\Release\net9.0\FinalProject.Core.dll
+D:\Projects\Final Project\src\Core\FinalProject.Core\obj\Release\net9.0\refint\FinalProject.Core.dll
+D:\Projects\Final Project\src\Core\FinalProject.Core\obj\Release\net9.0\FinalProject.Core.pdb
+D:\Projects\Final Project\src\Core\FinalProject.Core\obj\Release\net9.0\ref\FinalProject.Core.dll

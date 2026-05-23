@@ -1,0 +1,183 @@
+2026-05-14 06:36:33 [INF] Migrating database...
+2026-05-14 06:36:34 [ERR] Database initialization failed. Attempting EnsureCreated...
+System.InvalidOperationException: An error was generated for warning 'Microsoft.EntityFrameworkCore.Migrations.PendingModelChangesWarning': The model for context 'AppDbContext' has pending changes. Add a new migration before updating the database. This exception can be suppressed or logged by passing event ID 'RelationalEventId.PendingModelChangesWarning' to the 'ConfigureWarnings' method in 'DbContext.OnConfiguring' or 'AddDbContext'.
+   at Microsoft.EntityFrameworkCore.Diagnostics.EventDefinition`1.Log[TLoggerCategory](IDiagnosticsLogger`1 logger, TParam arg)
+   at Microsoft.EntityFrameworkCore.Diagnostics.RelationalLoggerExtensions.PendingModelChangesWarning(IDiagnosticsLogger`1 diagnostics, Type contextType)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in D:\Projects\Final Project\src\Api\FinalProject.Api\Program.cs:line 196
+2026-05-14 06:36:36 [INF] Application started in Development mode
+2026-05-14 06:36:36 [INF] Listening on: 
+2026-05-14 06:41:23 [INF] Migrating database...
+2026-05-14 06:41:24 [ERR] Database initialization failed. Attempting EnsureCreated...
+System.InvalidOperationException: An error was generated for warning 'Microsoft.EntityFrameworkCore.Migrations.PendingModelChangesWarning': The model for context 'AppDbContext' has pending changes. Add a new migration before updating the database. This exception can be suppressed or logged by passing event ID 'RelationalEventId.PendingModelChangesWarning' to the 'ConfigureWarnings' method in 'DbContext.OnConfiguring' or 'AddDbContext'.
+   at Microsoft.EntityFrameworkCore.Diagnostics.EventDefinition`1.Log[TLoggerCategory](IDiagnosticsLogger`1 logger, TParam arg)
+   at Microsoft.EntityFrameworkCore.Diagnostics.RelationalLoggerExtensions.PendingModelChangesWarning(IDiagnosticsLogger`1 diagnostics, Type contextType)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in D:\Projects\Final Project\src\Api\FinalProject.Api\Program.cs:line 196
+2026-05-14 06:41:26 [INF] Application started in Development mode
+2026-05-14 06:41:26 [INF] Listening on: 
+2026-05-14 06:56:29 [INF] Initializing database...
+2026-05-14 06:56:30 [INF] Seeding data...
+2026-05-14 06:56:30 [INF] Database initialization completed.
+2026-05-14 06:56:30 [INF] Application started in Development mode
+2026-05-14 06:56:30 [INF] Listening on: 
+2026-05-14 06:57:00 [INF] Request: GET / responded 404 in 554ms
+2026-05-14 06:57:00 [INF] HTTP GET / responded 404 in 623.1975 ms
+2026-05-14 06:57:35 [INF] HTTP GET /api/employees responded 401 in 118.7110 ms
+2026-05-14 06:58:46 [INF] HTTP GET /swagger responded 301 in 11.7372 ms
+2026-05-14 06:58:47 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 06:58:48 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 06:58:48 [ERR] HTTP GET /swagger/index.html responded 500 in 2222.2710 ms
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_ContentType(StringValues value)
+   at Microsoft.AspNetCore.Http.DefaultHttpResponse.set_ContentType(String value)
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.WriteErrorResponse(HttpContext context, HttpStatusCode statusCode, String message) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 48
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 41
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-05-14 07:08:08 [INF] Initializing database...
+2026-05-14 07:08:14 [INF] Seeding data...
+2026-05-14 07:08:17 [INF] Database initialization completed.
+2026-05-14 07:08:17 [INF] Application started in Development mode
+2026-05-14 07:08:17 [INF] Listening on: 
+2026-05-14 07:09:55 [WRN] Slow request: GET /swagger/index.html responded 200 in 1172ms
+2026-05-14 07:09:56 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:09:57 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:09:57 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:09:57 [INF] HTTP GET /swagger/index.js responded 200 in 673.3939 ms
+2026-05-14 07:09:57 [INF] HTTP GET /swagger/index.html responded 200 in 2500.1391 ms
+2026-05-14 07:09:57 [INF] HTTP GET /swagger/index.css responded 200 in 809.7540 ms
+2026-05-14 07:09:57 [INF] Request: GET /swagger/swagger-ui-standalone-preset.js responded 200 in 879ms
+2026-05-14 07:09:57 [INF] Request: GET /swagger/swagger-ui.css responded 200 in 879ms
+2026-05-14 07:09:57 [INF] Request: GET /swagger/swagger-ui-bundle.js responded 200 in 897ms
+2026-05-14 07:09:57 [WRN] Unable to configure Browser Link script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-05-14 07:09:57 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:09:58 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:09:58 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:09:58 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-05-14 07:09:58 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 2210.1002 ms
+2026-05-14 07:09:58 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 2255.5190 ms
+2026-05-14 07:09:58 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 2297.9876 ms
+2026-05-14 07:20:16 [INF] Initializing database...
+2026-05-14 07:20:19 [INF] Seeding data...
+2026-05-14 07:20:19 [INF] Database initialization completed.
+2026-05-14 07:20:19 [INF] Application started in Development mode
+2026-05-14 07:20:19 [INF] Listening on: 
+2026-05-14 07:20:27 [WRN] Slow request: GET /swagger/index.html responded 200 in 5564ms
+2026-05-14 07:20:28 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:20:28 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:20:28 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:20:28 [INF] HTTP GET /swagger/index.js responded 200 in 245.6637 ms
+2026-05-14 07:20:28 [INF] HTTP GET /swagger/index.css responded 200 in 289.8663 ms
+2026-05-14 07:20:28 [INF] HTTP GET /swagger/index.html responded 200 in 6150.9645 ms
+2026-05-14 07:20:28 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:20:28 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:20:28 [INF] Request: GET /swagger/swagger-ui-bundle.js responded 200 in 615ms
+2026-05-14 07:20:28 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 620.4860 ms
+2026-05-14 07:20:28 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 623.3982 ms
+2026-05-14 07:20:28 [WRN] Unable to configure Browser Link script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-05-14 07:20:28 [ERR] Unhandled exception occurred
+System.InvalidOperationException: Headers are read-only, response has already started.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.ThrowHeadersReadOnlyException()
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpHeaders.Microsoft.AspNetCore.Http.IHeaderDictionary.set_Item(String key, StringValues value)
+   at FinalProject.Api.Middleware.PerformanceMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\PerformanceMiddleware.cs:line 42
+   at FinalProject.Api.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext context) in D:\Projects\Final Project\src\Api\FinalProject.Api\Middleware\ExceptionHandlingMiddleware.cs:line 21
+2026-05-14 07:20:28 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 846.8893 ms
+2026-05-14 07:20:28 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-05-14 07:22:45 [INF] Initializing database...
+2026-05-14 07:22:49 [INF] Seeding data...
+2026-05-14 07:22:51 [INF] Database initialization completed.
+2026-05-14 07:22:52 [INF] Application started in Development mode
+2026-05-14 07:22:52 [INF] Listening on: 
+2026-05-14 07:22:56 [INF] Request: GET /swagger/index.html responded 200 in 954ms
+2026-05-14 07:22:56 [INF] HTTP GET /swagger/index.html responded 200 in 1012.7955 ms
+2026-05-14 07:22:56 [WRN] Unable to configure Browser Link script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-05-14 07:22:56 [INF] HTTP GET /swagger/index.js responded 200 in 154.3192 ms
+2026-05-14 07:22:56 [INF] HTTP GET /swagger/index.css responded 200 in 196.2116 ms
+2026-05-14 07:22:56 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-05-14 07:22:56 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 471.6094 ms
+2026-05-14 07:22:56 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 470.7298 ms
+2026-05-14 07:22:56 [INF] Request: GET /swagger/swagger-ui-bundle.js responded 200 in 503ms
+2026-05-14 07:22:56 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 523.3830 ms
+2026-05-14 07:22:57 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 1.7170 ms
+2026-05-14 07:22:57 [INF] Request: GET /swagger/v1/swagger.json responded 200 in 563ms
+2026-05-14 07:22:57 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 597.8833 ms
+2026-05-14 07:23:16 [INF] HTTP GET /health responded 200 in 128.0625 ms
+2026-05-14 07:23:56 [INF] Request: POST /api/Auth/login responded 200 in 604ms
+2026-05-14 07:23:56 [INF] HTTP POST /api/Auth/login responded 200 in 625.4776 ms
+2026-05-14 07:24:22 [INF] HTTP GET /api/Departments responded 401 in 26.2825 ms
+2026-05-14 07:24:37 [INF] Fetching departments from database
+2026-05-14 07:24:37 [WRN] Slow request: GET /api/Departments responded 200 in 1032ms
+2026-05-14 07:24:37 [INF] HTTP GET /api/Departments responded 200 in 1066.8950 ms
+2026-05-14 07:24:59 [INF] Fetching departments from database
+2026-05-14 07:24:59 [INF] HTTP GET /api/Departments responded 200 in 361.1581 ms
+2026-05-14 07:25:16 [INF] Fetching employees page 1 (size 10) from database
+2026-05-14 07:25:16 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2026-05-14 07:25:16 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2026-05-14 07:25:17 [INF] Request: GET /api/Employees responded 200 in 946ms
+2026-05-14 07:25:17 [INF] HTTP GET /api/Employees responded 200 in 983.9792 ms

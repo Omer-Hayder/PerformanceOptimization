@@ -1,0 +1,17 @@
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\bin\Release\net9.0\FinalProject.Infrastructure.deps.json
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\bin\Release\net9.0\FinalProject.Infrastructure.runtimeconfig.json
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\bin\Release\net9.0\FinalProject.Infrastructure.dll
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\bin\Release\net9.0\FinalProject.Infrastructure.pdb
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\bin\Release\net9.0\FinalProject.Core.dll
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\bin\Release\net9.0\FinalProject.Core.pdb
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalProject.Infrastructure.csproj.AssemblyReference.cache
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalProject.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalProject.Infrastructure.AssemblyInfoInputs.cache
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalProject.Infrastructure.AssemblyInfo.cs
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalProject.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalPro.E3EEFF13.Up2Date
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalProject.Infrastructure.dll
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\refint\FinalProject.Infrastructure.dll
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalProject.Infrastructure.pdb
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\FinalProject.Infrastructure.genruntimeconfig.cache
+D:\Projects\Final Project\src\Infrastructure\FinalProject.Infrastructure\obj\Release\net9.0\ref\FinalProject.Infrastructure.dll

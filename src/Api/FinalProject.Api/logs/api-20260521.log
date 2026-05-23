@@ -1,0 +1,21 @@
+2026-05-21 07:16:20 [INF] Initializing database...
+2026-05-21 07:16:30 [INF] Seeding data...
+2026-05-21 07:16:32 [INF] Database initialization completed.
+2026-05-21 07:16:33 [INF] Application started in Development mode
+2026-05-21 07:16:33 [INF] Listening on: 
+2026-05-21 07:16:46 [WRN] Slow request: GET /swagger responded 301 in 8083ms
+2026-05-21 07:16:46 [INF] HTTP GET /swagger responded 301 in 8133.0342 ms
+2026-05-21 07:16:46 [INF] HTTP GET /swagger/index.html responded 200 in 257.9267 ms
+2026-05-21 07:16:46 [WRN] Unable to configure Browser Link script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-05-21 07:16:46 [INF] HTTP GET /swagger/index.js responded 200 in 34.8381 ms
+2026-05-21 07:16:46 [INF] HTTP GET /swagger/index.css responded 200 in 132.0060 ms
+2026-05-21 07:16:46 [WRN] Unable to configure browser refresh script injection on the response. This may have been caused by the response's Content-Encoding: '["br"]'. Consider disabling response compression.
+2026-05-21 07:16:47 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 259.9901 ms
+2026-05-21 07:16:47 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 256.2976 ms
+2026-05-21 07:16:47 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 293.7133 ms
+2026-05-21 07:16:47 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 1.8310 ms
+2026-05-21 07:16:47 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 355.5052 ms
+2026-05-21 07:16:57 [INF] HTTP GET /health responded 200 in 113.1544 ms
+2026-05-21 07:17:16 [INF] HTTP GET /api/Employees responded 401 in 56.8762 ms
+2026-05-21 07:17:36 [INF] Request: POST /api/Auth/login responded 401 in 690ms
+2026-05-21 07:17:36 [INF] HTTP POST /api/Auth/login responded 401 in 709.0506 ms
